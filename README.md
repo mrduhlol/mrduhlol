@@ -1,4 +1,4 @@
-![Abhishek.A - Christmas GitHub profile](./profile-card.svg)
+![Abhishek.A - Mad Max: Fury Road](./assets/madmax_banner.svg)
 
 <!--
 <div align="center">
@@ -24,3 +24,4 @@
 [![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=mrduhlol&bg_color=0D1117&color=A8998D&line=F59E0B&point=FFE438&area=true&hide_border=true)](https://github.com/mrduhlol)
 
 </div>
+-->
