@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 320" width="900" height="320" fill="none">
+  <defs>
+    <linearGradient id="termBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a0e14" />
+      <stop offset="100%" stop-color="#0d1117" />
+    </linearGradient>
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00ff88" stop-opacity="0.45" />
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.25" />
+      <stop offset="100%" stop-color="#ff2e4c" stop-opacity="0.35" />
+    </linearGradient>
+  </defs>
+
+  <!-- Terminal window -->
+  <rect x="1" y="1" width="898" height="318" rx="14" fill="url(#termBg)" stroke="url(#borderGrad)" stroke-width="1.5" />
+
+  <!-- Title bar -->
+  <path d="M 1 15 A 14 14 0 0 1 15 1 L 885 1 A 14 14 0 0 1 899 15 L 899 38 L 1 38 Z" fill="#161b22" />
+  <line x1="1" y1="38" x2="899" y2="38" stroke="#30363d" stroke-width="1" />
+
+  <!-- Window controls -->
+  <circle cx="24" cy="20" r="6" fill="#ff5f56" />
+  <circle cx="44" cy="20" r="6" fill="#ffbd2e" />
+  <circle cx="64" cy="20" r="6" fill="#27c93f" />
+
+  <!-- Title bar label -->
+  <text x="450" y="24" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'Consolas', monospace" font-size="12" fill="#8b949e">
+    abhishek@github: ~/profile
+  </text>
+
+  <!-- Terminal text -->
+  <g font-family="'JetBrains Mono', 'Fira Code', 'Consolas', monospace" font-size="14">
+    <!-- Command 1 -->
+    <text x="28" y="72">
+      <tspan fill="#00ff88">┌──(</tspan><tspan fill="#38bdf8" font-weight="700">abhishek㉿github</tspan><tspan fill="#00ff88">)-[</tspan><tspan fill="#f8fafc">~/about_me</tspan><tspan fill="#00ff88">]</tspan>
+    </text>
+    <text x="28" y="94">
+      <tspan fill="#00ff88">└─$ </tspan><tspan fill="#e2e8f0">cat profile.yml</tspan>
+    </text>
+
+    <!-- YAML output -->
+    <text x="28" y="124"><tspan fill="#38bdf8">name:</tspan><tspan fill="#f8fafc"> Abhishek</tspan></text>
+    <text x="28" y="146"><tspan fill="#38bdf8">education:</tspan><tspan fill="#f8fafc"> CSE — Cybersecurity</tspan></text>
+    <text x="28" y="168"><tspan fill="#38bdf8">college:</tspan><tspan fill="#f8fafc"> Cauvery College of Engineering, Mysuru</tspan></text>
+
+    <text x="28" y="198"><tspan fill="#38bdf8">interests:</tspan><tspan fill="#cbd5e1"> [ </tspan><tspan fill="#00ff88">"Cybersecurity"</tspan><tspan fill="#cbd5e1">, </tspan><tspan fill="#00ff88">"Software Development"</tspan><tspan fill="#cbd5e1"> ]</tspan></text>
+    <text x="28" y="220"><tspan fill="#38bdf8">learning:</tspan><tspan fill="#cbd5e1">  [ </tspan><tspan fill="#f472b6">"AWS"</tspan><tspan fill="#cbd5e1">, </tspan><tspan fill="#f472b6">"Cloud Security"</tspan><tspan fill="#cbd5e1"> ]</tspan></text>
+
+    <!-- Divider -->
+    <line x1="28" y1="242" x2="872" y2="242" stroke="#21262d" stroke-width="1" stroke-dasharray="4 4" />
+
+    <!-- Command 2: Contact -->
+    <text x="28" y="268">
+      <tspan fill="#00ff88">┌──(</tspan><tspan fill="#38bdf8" font-weight="700">abhishek㉿github</tspan><tspan fill="#00ff88">)-[</tspan><tspan fill="#f8fafc">~/contact</tspan><tspan fill="#00ff88">]</tspan>
+    </text>
+    <text x="28" y="290">
+      <tspan fill="#00ff88">└─$ </tspan><tspan fill="#e2e8f0">echo $EMAIL $DISCORD</tspan>
+      <tspan fill="#475569">  →  </tspan>
+      <tspan fill="#00ff88">abhishek.a2534@gmail.com</tspan>
+      <tspan fill="#475569">  |  </tspan>
+      <tspan fill="#a855f7">dr_duhlol</tspan>
+    </text>
+
+    <!-- Blinking cursor -->
+    <rect x="812" y="277" width="9" height="16" fill="#00ff88">
+      <animate attributeName="opacity" values="1;1;0;0" dur="1.1s" repeatCount="indefinite" />
+    </rect>
+  </g>
+</svg>
